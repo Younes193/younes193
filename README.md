@@ -64,8 +64,3 @@ I'm **Younes**
  
 ---
 
-
-## 🌐 Portfolio
-
-👉 [younes193.github.io/younesbouk.github.io](https://younes193.github.io/younesbouk.github.io)
-
